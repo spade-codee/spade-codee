@@ -6,7 +6,7 @@ Full-stack developer. I build self-hosted tools, compilers and geospatial softwa
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[OpenHuddle](https://github.com/spade-codee/openhuddle)** | Video meetings you host yourself: no accounts, end-to-end encryption, and apps for Mac, Windows and Linux | JavaScript, React, LiveKit |
+| **[OpenHuddle](https://github.com/spade-codee/openhuddle)** | Video meetings you host yourself: no accounts, end-to-end encryption, and apps for Mac, Windows and Linux | TypeScript, React, Node.js, LiveKit |
 | **[FinLang](https://github.com/spade-codee/FinLang)** | A compiled language for financial risk, where adding a price to a rate is a compile error | Rust, Cranelift |
 | **[Safeguard](https://github.com/spade-codee/safeguard)** | A state machine language that turns unhandled conditions into compile errors, then generates C99 and TLA+ | Rust |
 | **[Portshield](https://github.com/spade-codee/portshield)** | Self-hosted tunnels that put a local port on a public URL over WireGuard (alpha) | Rust |
